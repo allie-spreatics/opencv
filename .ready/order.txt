@@ -1,0 +1,24 @@
+1. anaconda prompt 를 이용해서 opencv-python 명령어를 입력, opencv 설치한다.
+빈폴더에 python -m venv .venv (가상환경만들기)
+가상환경 활성화 .\.venv\Scripts\activate
+가상환경 죽이기(?) deactivate
+
+
+1. 파이썬 설치
+⦁	공식 사이트에서 3.10~3.12 아무거나 설치
+⦁	설치할 때 “Add Python to PATH” 체크했는지만 기억하면 됨.
+
+2. vscode 설치 후 익스텐션에서 python과 jupyter 둘 다 설치
+
+3. 새 폴더 만들고 가상환경 설정 및 진입 & 패키지 설치
+가상환경 만들기: python -m venv .venv
+가상환경 진입:  .\.venv\Scripts\activate
+pip install opencv-python numpy
+
+4. 실행시 vscode 위의 실행 (삼각형표시) 버튼 누르거나 아니면 그냥 python ~ 으로 진행해도 됨.
+
+5. vscode python 인터프리터를 가상환경으로 변경
+ctrl shift P >> [Python:Select Interpreter] 에서 [./.venv/Scripts/python.exe] 선택
+setting(ctrl ,) Python › Analysis: Use Library Code for Types 체크 必
+
+** 내드라이브에 ppt 있음 참고하셈
