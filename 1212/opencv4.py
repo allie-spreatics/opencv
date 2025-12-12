@@ -11,9 +11,11 @@ fps = cap.get(cv.CAP_PROP_FPS) # 카메라의 기본 fps 값
 # 카메라의 가로세로값 가져와서 반올림
 width = round(cap.get(cv.CAP_PROP_FRAME_WIDTH))
 height = round(cap.get(cv.CAP_PROP_FRAME_HEIGHT))
+print(width, height)
 
 # 최종 출력물
-out = cv.VideoWriter("output/dog.mp4", fourcc, fps, (width, height))
+out = cv.VideoWriter("output/store.mp4", fourcc, fps, (width, height))
+
 
 #### 카메라 값 읽어오기
 while cap.isOpened():
@@ -36,7 +38,7 @@ cv.destroyAllWindows()
 cv4_capture_image = cv.imread("output/cv4-capture.png")
 cv.imshow("capture image window", cv4_capture_image)
 
-cv4_capture_video = cv.VideoCapture("output/.mp4")
+cv4_capture_video = cv.VideoCapture("output/store.mp4")
 
 while cv4_capture_video.isOpened():
     ret, frame = cv4_capture_video.read()
@@ -46,7 +48,7 @@ while cv4_capture_video.isOpened():
 
     cv.imshow("capture video window", frame)
 
-    if cv.waitKey(int(1000/fps)) > 0:
+    if cv.waitKey(int(1000/fps)) > 0: # 주어진 fps 만큼 기다리라는 뜻ㅇ;ㅁ
         # key = cv.waitKey(0) # 0은 무한대기, 즉 사용자가 끄기 전엔 윈도우가 꺼지지 않음
 
         break

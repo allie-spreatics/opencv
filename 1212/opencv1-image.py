@@ -13,6 +13,7 @@ import cv2 as cv
 img = cv.imread("images/dogs.jpg") 
 img2 = cv.imread("images/dogs.jpg", cv.IMREAD_GRAYSCALE)
 
+print("image::", img)
 # 참고: 상대경로 쓰기 위해서는 파일 기준이 아니고 터미널 기준임
 
 ### 1-2. cv.imshow(윈도우이름, 읽어온 이미지): 이미지 새창으로 열기 ###
@@ -74,5 +75,4 @@ cv.destroyAllWindows()
 ## output 경로에 저장을 위해선 미리 폴더가 생성되어있어야 함.
 cv.imwrite("output/gray_cat.png", gray_cat) # jpg-png도 가능
 
-roi = img[338:].copy()
 

@@ -2,7 +2,7 @@ import cv2
 ###### 영상 읽기 #######
 
 # pixabay 에서 영상하나 다운로드해서 가져오기
-cap = cv2.VideoCapture("video/space.mp4")
+cap = cv2.VideoCapture("video/dog.mp4")
 
 ### cap.get(속성): 해당 영상의 속성들 가져오기
 print(cap.get(cv2.CAP_PROP_FRAME_WIDTH)) # 640, 원본영상의 가로길이
@@ -12,7 +12,8 @@ print(cap.get(cv2.CAP_PROP_FRAME_COUNT)) # 361.0, 원본영상의 총 프레임 
 print(cap.get(cv2.CAP_PROP_POS_FRAMES)) # 0.0, 현재 프레임 번호(프레임을 읽기 전엔 0)
 
 ''' 아래까지 다 쓰고나서 두번째 돌릴 때 설정해보기'''
-cap.set(cv2.CAP_PROP_POS_FRAMES, 300) # 속성들을 재설정할 수 있다. (프레임 시작점을 변경해서 영상이 빨리 끝나게 됨.)
+cap.set(cv2.CAP_PROP_POS_FRAMES, 200) # 속성들을 재설정할 수 있다. 
+# (프레임 시작점을 변경해서 영상이 빨리 끝나게 됨.)
 print("=== ===")
 ### cap.isOpened(): 정상적으로 파일이 열렸는지, (카메라 사용시 카메라가 연결됐는지) 확인
 # 파일이 손상되거나 경로가 틀리면 false
